@@ -5,8 +5,8 @@ tag `1.3.1`. The upstream MIT license and attribution are retained in [LICENSE](
 
 ## Supported scope
 
-- .NET 10 or later; the projects currently target `net10.0`.
-- Core R3 and WPF (`net10.0-windows`) only.
+- .NET 11 or later; the projects currently target `net11.0`.
+- Core R3 and WPF (`net11.0-windows`) only.
 - The WPF sample and core tests are included. Other platform integrations and samples are removed.
 
 The public APIs, scalar JSON converters, strong-name key and `1.3.1.0` assembly identity are retained
@@ -39,7 +39,7 @@ Important boundaries:
 
 ## Build and test
 
-Use Visual Studio MSBuild with the .NET 10 SDK and desktop workloads:
+Use Visual Studio MSBuild with the .NET 11 SDK and desktop workloads:
 
 ```powershell
 msbuild R3.sln /restore /t:Build /p:Configuration=Release /bl:r3-build.binlog
@@ -47,7 +47,7 @@ dotnet test tests\R3.Tests\R3.Tests.csproj -c Release --no-build --no-restore /b
 ```
 
 The solution includes only the core, WPF, WPF sample and tests. CI builds this same solution on Windows
-with .NET 10. The manual release workflow creates core/WPF packages as artifacts and does not publish
+with .NET 11. The manual release workflow creates core/WPF packages as artifacts and does not publish
 under the upstream owner's NuGet identity.
 
 See the [factory](docs/reference_factory.md) and [operator](docs/reference_operator.md) references for
